@@ -1,0 +1,2 @@
+Bibliothèques Firebase (Google), version 10.12.2, licence Apache 2.0 — https://firebase.google.com
+Servent uniquement à la connexion facultative et au classement en ligne (voir enligne.js).
